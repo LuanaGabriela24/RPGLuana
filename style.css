@@ -1,1 +1,14 @@
+body {
+    background-color: white;
+    color: pink;
+    font-family: "Playwrite AU TAS", cursive;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+    margin: 0;
+
+
+}
+
 font-family: "Playwrite AU TAS", cursive;
