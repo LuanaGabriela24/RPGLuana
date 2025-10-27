@@ -7,8 +7,23 @@ body {
     align-items: center;
     height: 700px;
     margin: 0;
-
-
 }
 
-font-family: "Playwrite AU TAS", cursive;
+button {
+    background-color: black;
+    color: aliceblue;
+    font-family: "Playwrite AU TAS", cursive;
+}
+
+.passo{
+    display: none;
+}
+
+.passo.ativo {
+    display: block;
+}
+
+main {
+    text-align: center;
+    max-width: 90%;
+}
